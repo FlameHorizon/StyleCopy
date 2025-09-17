@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"
+}
+
+.gray-bg {
+  background-color: #DFE6F1;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  padding-block: 24px;
+}
+
+.center-align {
+  text-align: center;
+}
+
+.svg-icon {
+  inline-size: 104px;
+}
+
+.item-name {
+  font-weight: bold;
+  font-size: 2rem;
+  padding-block: 0px;
+  margin-block: 0px;
+}
+
+.item-description {
+  padding-block: 10px;
+  margin-block: 0px;
+}
+
+.round-button {
+  inline-size: 26px;
+  block-size: 26px;
+  border: solid 1px #DFE6F1;
+  border-radius: 50%;
+  background-color: #EBF0F3;
+}
+
+
+input {
+  border: solid 1px #DFE6F1;
+  border-radius: 32px;
+  height: 30px;
+  max-width: 70px;
+  text-align: center;
+  align-content: center;
+}
+
+.round-submit-button {
+  margin-block-start: 10px;
+  color: antiquewhite;
+  font-size: 1rem;
+  font-weight: bold;
+  padding-block: 0px;
+  inline-size: 200px;
+  block-size: 40px;
+  border: solid 1px #DFE6F1;
+  border-radius: 32px;
+  background-color: #1974F4;
+}
+
+.round-submit-button:hover {
+  cursor: pointer;
+  background-color: #1667d9;
+}
+
+.two-column-layout {
+  display: grid;
+  gap: 30px;
+
+  @media (width > 800px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.four-column-layout {
+  display: grid;
+  gap: 15px;
+
+  @media (width > 800px) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+.wrapper {
+  max-inline-size: 1000px;
+  margin-inline: auto;
+  padding-inline: 10px;
+}
+
+
+#close-btn {
+  position: absolute;
+  right: 30px;
+  color:#6C757D;
+  background-color: transparent;
+  border: none;
+}
+
+#close-btn:hover {
+  cursor: pointer;
+  background-color: #cbd9ea;
+  border-radius: 50%;
+  border:#394E6A solid 2px;
+}
+
+.box {
+  place-items: center;
+  max-width: 56rem;
+}
+
+.round-bg {
+  font-weight: bold;
+  font-size: 2rem;
+  background-color: #483DA1;
+  color: #E7FCFB;
+  display: inline-block;
+  border-radius: 40px;
+  margin-block: 10px;
+}
+
+.round-bg p {
+  margin-block: 0px;
+  margin-inline: 0px;
+  padding-block: 10px;
+  padding-inline: 20px;
+}
+
+.category-name {
+  color: #046BFB;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.category-description {
+  color: #6C757D;
+  font-size: 1rem;
+}
+
+.category-header {
+  margin-block-start: 26px;
+  margin-block-end: 16px;
+}
+
+.category-header p {
+  margin-block: 6px;
+  margin-inline: 0px;
+  padding-block: 0px;
+  padding-inline: 0px;
+}
+
+.store-text {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-block: 0px;
+  padding-block: 0px;
+  color:#394E6A;
+}
+
+.available-droplets {
+  font-size: 1rem;
+  margin-block: 0px;
+  padding-block: 0px;
+  color: #1974F4;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  vertical-align: middle;
+  padding-block-start: 40px;
+}
+
+.round-available-droplets-button {
+  color: antiquewhite;
+  background-color: #f1f2f1;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding-block: 6px;
+  border-radius: 32px;
+  border: solid 2px #DFE6F1;
+}
+
+.flag {
+  font-size: 72px;
+}
+
+.country-name {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-block: 6px;
+  padding-block: 0px;
+}
